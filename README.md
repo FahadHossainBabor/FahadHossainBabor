@@ -1,4 +1,4 @@
-# Hi, I'm Fahad Hossain 👋
+# Hi, I'm Fahad Hossain
 
 I'm an undergraduate student in **Computer Science and Engineering** at **Rajshahi University of Engineering & Technology (RUET)**.
 
